@@ -148,7 +148,7 @@ main {
 
 .tools-section h3 {
   font-size: 2rem;
-  color: var(--muted);
+  color: var(--foreground);
   font-weight: 500;
   margin-bottom: 1rem;
 }

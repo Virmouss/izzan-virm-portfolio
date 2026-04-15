@@ -44,7 +44,6 @@ export const portfolioData = {
                 company: "Universitas Pendidikan Indonesia",
                 date: "2021 - 2025",
                 description: [
-                    "Graduated with honors.",
                     "Focused on Intelligent Devices",
                     "Achieved a high distinction (A-) for a final thesis project involving the design and development of an application to estimate palm oil plantation productivity using YOLOv8 and UAV drone imagery"
 
@@ -72,7 +71,7 @@ export const portfolioData = {
             description: "For my final year project I built PLEPS. PLEPS stands for “Program Lunak Estimasi Produktivitas Sawit”. it’s a software to calculate and estimate productivity of oil plantation. Developed a machine learning model to detect palm oil trees from UAV aerial images of palm oil plantation. The machine learning model was developed using transfer learning from YOLOv8 models.",
             link: "https://github.com/Virmouss/PLEPS",
             tags: ["python", "pytorch", "machine learning", "deep learning"],
-            images: ["/projects/anubis-1.png"],
+            images: ["/projects/pleps.jpg"],
         },
         {
             title: "PoE 2 White Base",

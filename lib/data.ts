@@ -6,7 +6,7 @@ export const portfolioData = {
         bio: "Currently pursuing a career in Backend Developer and AI Engineer. Making scripts and tools as a hobby.",
     },
     contacts: [
-        { label: "Resume", url: "https://drive.google.com/file/d/1uPfgN4wFMVx6TH4Qb3HzwT_cdLXbaQmZ/view?usp=sharing" },
+        { label: "Resume", url: "https://drive.google.com/file/d/1InbCwzUorDA9m3YBVpvLSrm6ib-sUIdA/view?usp=sharing" },
         { label: "GitHub", url: "https://github.com/Virmouss" },
         { label: "LinkedIn", url: "https://www.linkedin.com/in/izzana24/" },
         { label: "WhatsApp", url: "https://wa.me/6285720460241" },
